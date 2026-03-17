@@ -12,7 +12,7 @@ class RandomMixer extends StatefulWidget {
 class _RandomMixerState extends State<RandomMixer> {
   final _rng = Random();
   int _num = 0;
-  String _card = "Click \"Mix everything\"to draw";
+  String _card = "Click now \"Mix everything\" to draw";
   Color _color = Colors.grey;
 
   void _update() => setState(() {
@@ -36,7 +36,7 @@ class _RandomMixerState extends State<RandomMixer> {
             Text("Card: $_card", style: const TextStyle(fontSize: 24)),
             Container(height: 50, color: _color),
             Text("Hex: #${_color.value.toRadixString(16).toUpperCase().substring(2)}", style: const TextStyle(fontSize: 20)),
-            ElevatedButton(onPressed: _update, child: const Text("Mix Everything")),
+            ElevatedButton(onPressed: _update, child: const Text("Mix Everything now")),
           ],
         ),
       ),
